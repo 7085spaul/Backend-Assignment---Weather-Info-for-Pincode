@@ -1,0 +1,5 @@
+# Local development configuration - DO NOT COMMIT
+# Copy this file to application-local.properties and add your API key
+
+# OpenWeather API Key - Get yours from https://openweathermap.org/api
+openweather.api-key=your_actual_api_key_here
